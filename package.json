@@ -90,7 +90,7 @@
 		"@eslint/js": "^10.0.1",
 		"@sindresorhus/tsconfig": "^8.1.0",
 		"@tsconfig/bun": "^1.0.10",
-		"@types/node": "^25.6.0",
+		"@types/node": "^26.1.1",
 		"@types/react": "^19.2.14",
 		"@types/ws": "^8.18.1",
 		"@vdemedes/prettier-config": "^2.0.1",
